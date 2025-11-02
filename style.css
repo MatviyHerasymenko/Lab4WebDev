@@ -1,0 +1,243 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 20px 0;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-bar {
+    border: 1px solid #6b6b6bfb;
+    display: flex;
+    border-radius: 5px;
+}
+.search-bar input {
+    border: none;
+    padding: 10px;
+    outline: none;
+}
+.search-bar .search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0 10px;
+}
+.search-bar .search-btn img {
+    width: 16px;
+    height: 16px;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.menu-toggle img {
+    width: 24px;
+    height: 24px;
+    display: block;
+}
+
+.site-main {
+    padding: 60px 0;
+    position: relative;
+    overflow: hidden;
+    background-image: radial-gradient(circle at top right, rgba(230, 185, 0, 0.4) 0%, transparent 40%);
+    background-repeat: no-repeat;
+}
+
+
+.services-section {
+    position: relative;
+    z-index: 1;
+}
+.services-section h1 {
+    font-size: 3rem;
+    color: #333;
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+.services-intro {
+    font-size: 1rem;
+    color: #555;
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+}
+
+.service-card {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    padding: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.service-card .card-image {
+    width: 100%;
+    display: block;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+}
+.service-card h3 {
+    font-size: 1.25rem;
+    color: #E6B900;
+    padding: 20px 0 0 0;
+    margin: 0;
+}
+.service-card p {
+    font-size: 0.9rem;
+    color: #666;
+    padding: 10px 0 0 0;
+    line-height: 1.5;
+}
+
+.site-footer {
+    background-color: #333;
+    color: #fff;
+    padding: 40px 0;
+}
+.site-footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-logo {
+    width: 100px;
+}
+
+.footer-nav-desktop a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+.footer-nav-desktop a:hover {
+    color: #E6B900;
+}
+
+.menu-toggle-footer {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.menu-toggle-footer img {
+    width: 24px;
+    height: 24px;
+    filter: invert(1);
+    display: block;
+}
+
+@media (max-width: 768px) {
+    
+    .site-header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .site-main {
+        background-image: none;
+    }
+
+    .services-section h1 {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    .services-intro {
+        text-align: center;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-nav-desktop {
+        display: none;
+    }
+
+    .menu-toggle-footer {
+        display: block;
+    }
+}
+
+.sidebar-menu {
+    height: 100%;
+    width: 300px;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0; 
+    background-color: #1a1a1a;
+    padding-top: 60px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease-in-out; 
+    transform: translateX(-100%); 
+}
+
+.sidebar-menu:target {
+    transform: translateX(0);
+}
+
+.sidebar-close-btn {
+    position: absolute;
+    top: 15px;
+    left: 25px;
+    font-size: 36px;
+    line-height: 1;
+    color: #818181;
+    text-decoration: none;
+    cursor: pointer;
+}
+.sidebar-close-btn:hover {
+    color: #f1f1f1;
+}
+
+.sidebar-nav a {
+    padding: 10px 15px 10px 32px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidebar-nav a:hover {
+    color: #f1f1f1;
+}
